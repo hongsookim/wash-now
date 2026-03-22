@@ -10,3 +10,4 @@ build/
 .mypy_cache/
 alembic/versions/*.py
 !alembic/versions/.gitkeep
+test.db
